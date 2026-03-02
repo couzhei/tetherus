@@ -1,7 +1,7 @@
 services:
 
   db:
-    image: postgres:18.2-trixie
+    image: postgres:18.3-trixie
     restart: always
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
